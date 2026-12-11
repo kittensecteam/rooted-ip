@@ -55,11 +55,11 @@ pkg install git
 ```
 
 ```
-git clone https://github.com/kittensecteam/YOUR-REPO-NAME.git
+git clone https://github.com/kittensecteam/rooted-ip.git
 ```
 
 ```
-cd YOUR-REPO-NAME
+cd rooted-ip
 ```
 
 ```
